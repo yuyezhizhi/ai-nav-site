@@ -880,7 +880,8 @@
       const hotSection = document.getElementById('hot-section');
       const loadMoreContainer = document.getElementById('load-more-container');
       
-      document.getElementById('current-count').textContent = `${filtered.length} 个工具`;
+      const currentCount = document.getElementById('current-count');
+      if (currentCount) currentCount.textContent = `${filtered.length} 个工具`;
       document.getElementById('section-title').textContent = categoryNames[currentCategory];
 
       // Show/hide hot section
@@ -1213,7 +1214,7 @@
       renderTools();
     });
 
-    document.getElementById('toggle-compare').addEventListener('click', () => {
+    document.getElementById('toggle-compare')?.addEventListener('click', () => {
       compareMode = !compareMode;
       const btn = document.getElementById('toggle-compare');
       

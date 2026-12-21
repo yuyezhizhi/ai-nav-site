@@ -424,5 +424,19 @@
     "views": 50000000,
     "likes": 120000,
     "featured": false
+  },
+  {
+    "name": "Nexior",
+    "url": "https://github.com/AceDataCloud/Nexior",
+    "category": "image",
+    "description": "可自托管的开源 AI 工作台，在浏览器中用参考图编辑商品图和视觉稿。生成调用按量计费。",
+    "icon": "🖼️",
+    "hot": false,
+    "tags": [
+      "参考图",
+      "图像编辑",
+      "自托管"
+    ],
+    "price": "开源应用 / 付费 API"
   }
 ]
